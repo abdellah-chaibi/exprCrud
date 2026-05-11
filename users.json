@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Ahmed Benali",
+      "email": "ahmed@example.com",
+      "age": 22,
+      "active": true
+    },
+    {
+      "id": 2,
+      "name": "Sara Khaled",
+      "email": "sara@example.com",
+      "age": 19,
+      "active": false
+    },
+    {
+      "id": 3,
+      "name": "Yacine Toumi",
+      "email": "yacine@example.com",
+      "age": 25,
+      "active": true
+    }
+  ]
+}
